@@ -1,0 +1,60 @@
+customer-support-ai/
+│
+├── app/
+│   ├── main.py
+│   │
+│   ├── api/
+│   │   ├── routes/
+│   │   │   ├── support.py
+│   │   │   ├── status.py
+│   │   │   └── feedback.py
+│   │
+│   ├── stages/
+│   │   ├── intent/
+│   │   │   ├── classifier.py
+│   │   │   └── schemas.py
+│   │   │
+│   │   ├── agent/
+│   │   │   ├── orchestrator.py
+│   │   │   ├── tools.py
+│   │   │   └── policies.py
+│   │   │
+│   │   ├── verification/
+│   │   │   ├── verifier.py
+│   │   │   └── rules.py
+│   │   │
+│   │   └── feedback/
+│   │       ├── collector.py
+│   │       └── analyzer.py
+│   │
+│   ├── infrastructure/
+│   │   ├── llm/
+│   │   │   ├── client.py
+│   │   │   └── rate_limiter.py
+│   │   ├── queue/
+│   │   ├── database/
+│   │   ├── monitoring/
+│   │   └── security/
+│   │
+│   ├── workers/
+│   │   └── tasks.py
+│   │
+│   ├── models/
+│   ├── schemas/
+│   └── core/
+│
+├── tests/
+│   ├── unit/
+│   ├── integration/
+│   └── load/
+│
+├── monitoring/
+│   ├── prometheus.yml
+│   └── grafana/
+│
+├── docker/
+│
+├── Dockerfile
+├── docker-compose.yml
+├── requirements.txt
+└── .env.example

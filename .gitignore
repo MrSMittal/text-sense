@@ -1,0 +1,31 @@
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+
+# Tests and tools
+.pytest_cache/
+.coverage
+htmlcov/
+.ipynb_checkpoints/
+
+# Local data
+*.db
+*.sqlite3
+cache.json
+assets/dataset/
+celerybeat-schedule*
+
+# Logs and editors
+*.log
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

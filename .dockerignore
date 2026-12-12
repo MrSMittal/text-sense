@@ -1,0 +1,35 @@
+# Secrets
+**/.env
+**/.env.*
+
+# Git and editors
+.git
+.gitignore
+**/.vscode
+**/.idea
+**/.DS_Store
+**/Thumbs.db
+
+# Python caches and environments
+**/__pycache__
+**/*.py[cod]
+**/.venv
+**/venv
+**/*.egg-info
+**/.pytest_cache
+**/.coverage
+**/htmlcov
+
+# Not needed in the image
+tests
+monitoring
+assets
+**/*.ipynb
+**/.ipynb_checkpoints
+**/*.db
+**/*.sqlite3
+**/cache.json
+**/*.log
+Dockerfile
+docker-compose.yml
+.dockerignore
