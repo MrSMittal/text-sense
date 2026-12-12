@@ -39,3 +39,12 @@ services:
     image: grafana/grafana
     volumes: ["./monitoring/grafana:/etc/grafana/provisioning/datasources:ro"]
     ports: ["3000:3000"]
+
+  frontend:
+    <<: *app
+    command: streamlit run frontend/streamlit_app.py --server.address=0.0.0.0 --server.port=8501
+    environment:
+      API_URL: http://api:8000
+    volumes: ["./frontend:/srv/frontend:ro"]
+    ports: ["8501:8501"]
+    depends_on: [api]

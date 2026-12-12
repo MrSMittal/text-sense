@@ -24,3 +24,4 @@ prometheus-client
 pytest
 httpx
 locust
+streamlit
